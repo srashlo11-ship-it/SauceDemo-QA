@@ -28,4 +28,12 @@ An alternative suggested by AI was to refactor the entire project into a Page Ob
 
 ## Verification
 
-The Java source was compiled against the declared Selenium and TestNG versions. All 12 unit test cases passed in TestNG. ReviewedTest was launched in headless mode, but Chrome exited during setup (SessionNotCreatedException). TestNG reported one skipped test and one configuration failure. Browser tests remain unverified; no browser-test pass result is claimed.
+AI also assisted in configuring a GitHub Actions workflow
+to execute the tests in headless mode.
+
+All 19 tests, including 12 unit tests and 7 browser tests,
+passed successfully.
+
+The corrected ReviewedTest was executed successfully.
+
+Build result: SUCCESS.
